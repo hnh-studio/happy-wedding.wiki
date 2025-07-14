@@ -60,5 +60,3 @@ Mục tiêu: xây dựng một hệ thống hiện đại, dễ dùng, thân thi
 - [MinIO & Image Storage](https://github.com/hnh-studio/happy-wedding/wiki/MinIO-Storage)
 - [Email and Zalo Integration](https://github.com/hnh-studio/happy-wedding/wiki/Email-Zalo-Sending)
 - [Deployment with MicroK8s](https://github.com/hnh-studio/happy-wedding/wiki/Deployment-with-MicroK8s)
-
----
